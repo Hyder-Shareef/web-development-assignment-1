@@ -1,0 +1,42 @@
+body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #f8f8f8;
+        }
+        .container {
+            background-color: gray;
+            padding: 200px 300px;
+            border-radius: 15px;
+            text-align: center;
+
+        }
+        input {
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+            border-radius: 5px;
+
+        }
+        button {
+            padding: 10px 15px;
+            border: none;
+            background-color: greenyellow;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+
+        }
+        #result {
+            margin-top: 15px;
+            color: black;
+            background-color:greenyellow;
+            border-radius: 20px;
+            
+        }
+        button:hover {
+            background-color: greenyellow;
+        }
+    
+

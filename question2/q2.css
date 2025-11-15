@@ -1,0 +1,56 @@
+
+
+#container {
+        background-color: gray;
+        border: 2px solid lightgreen;
+        border-radius: 2px;
+        padding: 40px;
+        position: relative;
+}
+
+#number{
+        padding: 10px 15px;
+        border-radius: 10px;
+        background-color: white;
+        color:black;
+        font-size: 25px;
+
+}
+   
+
+h2 {
+    text-align: center;
+    color: black;
+    margin-bottom: 30px;
+   
+}
+
+#show{
+    padding: 15px 30px;
+    margin-left: 15px;
+}
+
+#show{
+        padding: 12px 30px;
+        font-size: 18px;
+        background-color: greenyellow;
+        color: black;
+        border: 2px solid greenyellow;
+        border-radius: 6px;
+        cursor: pointer;
+      
+}
+
+
+
+#result {
+        margin-top: 20px;
+        padding: 20px;
+        background: white;
+        border-radius: 8px;
+        border: 1px solid greenyellow;
+        color: black;
+}
+      
+     
+        
